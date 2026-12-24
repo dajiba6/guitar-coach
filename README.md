@@ -64,3 +64,7 @@ npm run build
 本次实测通过 Python 账号与练习统计测试（5 项）、前端生产构建及浏览器面板操作。完整 Playwright 套件需独立测试环境，默认会复用 5176 / 8095 上的服务。
 
 前端使用 React、TypeScript、Vite、dnd-kit、Radix Dialog 与 Web Audio；后端使用 Python 标准库和 SQLite。alphaTex 由 alphaTab 解析。吉他采样来源与使用说明见 [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MISguitar.html)。
+
+## 许可证
+
+项目代码采用 [MIT License](LICENSE)，版权归 2026 dajiba6 所有。第三方依赖与素材沿用各自的许可证和使用条款。
