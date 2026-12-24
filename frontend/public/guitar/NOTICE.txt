@@ -1,0 +1,9 @@
+吉他采样来自 University of Iowa Electronic Music Studios 的 Musical Instrument Samples。
+
+录音：Raimundo 118 古典吉他，演奏 Brian Penkrot，2011 年 12 月 11 日，消声室。
+麦克风 Earthworks QTC40，距离 5 英尺。技术：Shane Hoose、Zach Zubow。
+来源：https://theremin.music.uiowa.edu/MISguitar.html
+使用说明：https://theremin.music.uiowa.edu/MIS.html
+“Since 1997, these recordings have been freely available on this website and may be downloaded and used for any projects, without restrictions.”
+
+本目录中的文件由 mf 力度的分弦半音阶录音拆成单音，并校正到十二平均律音高，供练习播放使用。

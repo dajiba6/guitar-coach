@@ -1,0 +1,27 @@
+local_data/
+.venv/
+.env
+.env.*
+!.env.example
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+
+# Private data, local credentials and generated artifacts
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.pem
+*.key
+*.har
+*storageState*.json
+.auth/
+playwright/.auth/
+.DS_Store
+backups/
+deliverables/

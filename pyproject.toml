@@ -1,0 +1,6 @@
+[project]
+name = "kama-guitar"
+version = "0.1.0"
+description = "Kama Guitar practice room"
+requires-python = ">=3.11"
+dependencies = []
